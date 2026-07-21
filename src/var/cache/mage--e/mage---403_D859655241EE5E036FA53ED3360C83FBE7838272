@@ -1,0 +1,279 @@
+
+<div class="nav-bar">
+<!-- menu start -->
+<ul id="nav">
+<li class=" active  level0"> <a href="http://127.0.0.1/index.php/admin/dashboard/index/key/$dashboard/index$/" id="nav-admin-dashboard"    class="active"><span>Dashboard</span></a>
+</li>
+<li class="  parent level0"> <a href="#" id="nav-admin-sales"   onclick="return false" class=""><span>Sales</span></a>
+<ul >
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/sales_order/index/key/$sales_order/index$/" id="nav-admin-sales-order"    class=""><span>Orders</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/sales_invoice/index/key/$sales_invoice/index$/" id="nav-admin-sales-invoice"    class=""><span>Invoices</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/sales_shipment/index/key/$sales_shipment/index$/" id="nav-admin-sales-shipment"    class=""><span>Shipments</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/sales_creditmemo/index/key/$sales_creditmemo/index$/" id="nav-admin-sales-creditmemo"    class=""><span>Credit Memos</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/sales_transactions/index/key/$sales_transactions/index$/" id="nav-admin-sales-transactions"    class=""><span>Transactions</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/sales_recurring_profile/index/key/$sales_recurring_profile/index$/" id="nav-admin-sales-recurring_profile"    class=""><span>Recurring Profiles (beta)</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/sales_billing_agreement/index/key/$sales_billing_agreement/index$/" id="nav-admin-sales-billing_agreement"    class=""><span>Billing Agreements</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/checkout_agreement/index/key/$checkout_agreement/index$/" id="nav-admin-sales-checkoutagreement"    class=""><span>Terms and Conditions</span></a>
+</li>
+<li class="  parent last level1"> <a href="#" id="nav-admin-sales-tax"   onclick="return false" class=""><span>Tax</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/tax_rule/index/key/$tax_rule/index$/" id="nav-admin-sales-tax-rules"    class=""><span>Manage Tax Rules</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/tax_rate/index/key/$tax_rate/index$/" id="nav-admin-sales-tax-rates"    class=""><span>Manage Tax Zones &amp; Rates</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/tax_rate/importExport/key/$tax_rate/importExport$/" id="nav-admin-sales-tax-import_export"    class=""><span>Import / Export Tax Rates</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/tax_class_customer/index/key/$tax_class_customer/index$/" id="nav-admin-sales-tax-classes_customer"    class=""><span>Customer Tax Classes</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/tax_class_product/index/key/$tax_class_product/index$/" id="nav-admin-sales-tax-classes_product"    class=""><span>Product Tax Classes</span></a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="  parent level0"> <a href="#" id="nav-admin-catalog"   onclick="return false" class=""><span>Catalog</span></a>
+<ul >
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/catalog_product/index/key/$catalog_product/index$/" id="nav-admin-catalog-products"    class=""><span>Manage Products</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/catalog_category/index/key/$catalog_category/index$/" id="nav-admin-catalog-categories"    class=""><span>Manage Categories</span></a>
+</li>
+<li class="  parent level1"> <a href="#" id="nav-admin-catalog-attributes"   onclick="return false" class=""><span>Attributes</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/catalog_product_attribute/index/key/$catalog_product_attribute/index$/" id="nav-admin-catalog-attributes-attributes"    class=""><span>Manage Attributes</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/catalog_product_set/index/key/$catalog_product_set/index$/" id="nav-admin-catalog-attributes-sets"    class=""><span>Manage Attribute Sets</span></a>
+</li>
+</ul>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/urlrewrite/index/key/$urlrewrite/index$/" id="nav-admin-catalog-urlrewrite"    class=""><span>URL Rewrite Management</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/catalog_search/index/key/$catalog_search/index$/" id="nav-admin-catalog-search"    class=""><span>Search Terms</span></a>
+</li>
+<li class="  parent level1"> <a href="#" id="nav-admin-catalog-reviews_ratings"   onclick="return false" class=""><span>Reviews and Ratings</span></a>
+<ul >
+<li class="  parent level2"> <a href="#" id="nav-admin-catalog-reviews_ratings-reviews"   onclick="return false" class=""><span>Customer Reviews</span></a>
+<ul >
+<li class="  level3"> <a href="http://127.0.0.1/index.php/admin/catalog_product_review/pending/key/$catalog_product_review/pending$/" id="nav-admin-catalog-reviews_ratings-reviews-pending"    class=""><span>Pending Reviews</span></a>
+</li>
+<li class="  last level3"> <a href="http://127.0.0.1/index.php/admin/catalog_product_review/index/key/$catalog_product_review/index$/" id="nav-admin-catalog-reviews_ratings-reviews-all"    class=""><span>All Reviews</span></a>
+</li>
+</ul>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/rating/index/key/$rating/index$/" id="nav-admin-catalog-reviews_ratings-ratings"    class=""><span>Manage Ratings</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level1"> <a href="#" id="nav-admin-catalog-tag"   onclick="return false" class=""><span>Tags</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/tag/index/key/$tag/index$/" id="nav-admin-catalog-tag-all"    class=""><span>All Tags</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/tag/pending/key/$tag/pending$/" id="nav-admin-catalog-tag-pending"    class=""><span>Pending Tags</span></a>
+</li>
+</ul>
+</li>
+<li class="  last level1"> <a href="http://127.0.0.1/index.php/admin/sitemap/index/key/$sitemap/index$/" id="nav-admin-catalog-sitemap"    class=""><span>Google Sitemap</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level0"> <a href="#" id="nav-admin-customer"   onclick="return false" class=""><span>Customers</span></a>
+<ul >
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/customer/index/key/$customer/index$/" id="nav-admin-customer-manage"    class=""><span>Manage Customers</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/customer_group/index/key/$customer_group/index$/" id="nav-admin-customer-group"    class=""><span>Customer Groups</span></a>
+</li>
+<li class="  last level1"> <a href="http://127.0.0.1/index.php/admin/customer_online/index/key/$customer_online/index$/" id="nav-admin-customer-online"    class=""><span>Online Customers</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level0"> <a href="#" id="nav-admin-promo"   onclick="return false" class=""><span>Promotions</span></a>
+<ul >
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/promo_catalog/index/key/$promo_catalog/index$/" id="nav-admin-promo-catalog"    class=""><span>Catalog Price Rules</span></a>
+</li>
+<li class="  last level1"> <a href="http://127.0.0.1/index.php/admin/promo_quote/index/key/$promo_quote/index$/" id="nav-admin-promo-quote"    class=""><span>Shopping Cart Price Rules</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level0"> <a href="#" id="nav-admin-newsletter"   onclick="return false" class=""><span>Newsletter</span></a>
+<ul >
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/newsletter_template/index/key/$newsletter_template/index$/" id="nav-admin-newsletter-template"    class=""><span>Newsletter Templates</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/newsletter_queue/index/key/$newsletter_queue/index$/" id="nav-admin-newsletter-queue"    class=""><span>Newsletter Queue</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/newsletter_subscriber/index/key/$newsletter_subscriber/index$/" id="nav-admin-newsletter-subscriber"    class=""><span>Newsletter Subscribers</span></a>
+</li>
+<li class="  last level1"> <a href="http://127.0.0.1/index.php/admin/newsletter_problem/index/key/$newsletter_problem/index$/" id="nav-admin-newsletter-problem"    class=""><span>Newsletter Problem Reports</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level0"> <a href="#" id="nav-admin-cms"   onclick="return false" class=""><span>CMS</span></a>
+<ul >
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/cms_page/index/key/$cms_page/index$/" id="nav-admin-cms-page"    class=""><span>Pages</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/cms_block/index/key/$cms_block/index$/" id="nav-admin-cms-block"    class=""><span>Static Blocks</span></a>
+</li>
+<li class="  last level1"> <a href="http://127.0.0.1/index.php/admin/widget_instance/index/key/$widget_instance/index$/" id="nav-admin-cms-widget_instance"    class=""><span>Widgets</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level0"> <a href="#" id="nav-admin-report"   onclick="return false" class=""><span>Reports</span></a>
+<ul >
+<li class="  parent level1"> <a href="#" id="nav-admin-report-salesroot"   onclick="return false" class=""><span>Sales</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_sales/sales/key/$report_sales/sales$/" id="nav-admin-report-salesroot-sales"    class=""><span>Orders</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_sales/tax/key/$report_sales/tax$/" id="nav-admin-report-salesroot-tax"    class=""><span>Tax</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_sales/invoiced/key/$report_sales/invoiced$/" id="nav-admin-report-salesroot-invoiced"    class=""><span>Invoiced</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_sales/shipping/key/$report_sales/shipping$/" id="nav-admin-report-salesroot-shipping"    class=""><span>Shipping</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_sales/refunded/key/$report_sales/refunded$/" id="nav-admin-report-salesroot-refunded"    class=""><span>Refunds</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_sales/coupons/key/$report_sales/coupons$/" id="nav-admin-report-salesroot-coupons"    class=""><span>Coupons</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/paypal_reports/index/key/$paypal_reports/index$/" id="nav-admin-report-salesroot-paypal_settlement_reports"    class=""><span>PayPal Settlement Reports</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level1"> <a href="#" id="nav-admin-report-shopcart"   onclick="return false" class=""><span>Shopping Cart</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_shopcart/product/key/$report_shopcart/product$/" id="nav-admin-report-shopcart-product"    class=""><span>Products in carts</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/report_shopcart/abandoned/key/$report_shopcart/abandoned$/" id="nav-admin-report-shopcart-abandoned"    class=""><span>Abandoned carts</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level1"> <a href="#" id="nav-admin-report-products"   onclick="return false" class=""><span>Products</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_sales/bestsellers/key/$report_sales/bestsellers$/" id="nav-admin-report-products-bestsellers"    class=""><span>Bestsellers</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_product/sold/key/$report_product/sold$/" id="nav-admin-report-products-sold"    class=""><span>Products Ordered</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_product/viewed/key/$report_product/viewed$/" id="nav-admin-report-products-viewed"    class=""><span>Most Viewed</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_product/lowstock/key/$report_product/lowstock$/" id="nav-admin-report-products-lowstock"    class=""><span>Low stock</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/report_product/downloads/key/$report_product/downloads$/" id="nav-admin-report-products-downloads"    class=""><span>Downloads</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level1"> <a href="#" id="nav-admin-report-customers"   onclick="return false" class=""><span>Customers</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_customer/accounts/key/$report_customer/accounts$/" id="nav-admin-report-customers-accounts"    class=""><span>New Accounts</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_customer/totals/key/$report_customer/totals$/" id="nav-admin-report-customers-totals"    class=""><span>Customers by orders total</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/report_customer/orders/key/$report_customer/orders$/" id="nav-admin-report-customers-orders"    class=""><span>Customers by number of orders</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level1"> <a href="#" id="nav-admin-report-tags"   onclick="return false" class=""><span>Tags</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_tag/customer/key/$report_tag/customer$/" id="nav-admin-report-tags-customer"    class=""><span>Customers</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_tag/product/key/$report_tag/product$/" id="nav-admin-report-tags-product"    class=""><span>Products</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/report_tag/popular/key/$report_tag/popular$/" id="nav-admin-report-tags-popular"    class=""><span>Popular</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level1"> <a href="#" id="nav-admin-report-review"   onclick="return false" class=""><span>Reviews</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/report_review/customer/key/$report_review/customer$/" id="nav-admin-report-review-customer"    class=""><span>Customers Reviews</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/report_review/product/key/$report_review/product$/" id="nav-admin-report-review-product"    class=""><span>Products Reviews</span></a>
+</li>
+</ul>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/report/search/key/$report/search$/" id="nav-admin-report-search"    class=""><span>Search Terms</span></a>
+</li>
+<li class="  last level1"> <a href="http://127.0.0.1/index.php/admin/report_statistics/index/key/$report_statistics/index$/" id="nav-admin-report-statistics"    class=""><span>Refresh Statistics</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level0"> <a href="#" id="nav-admin-system"   onclick="return false" class=""><span>System</span></a>
+<ul >
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/system_account/index/key/$system_account/index$/" id="nav-admin-system-myaccount"    class=""><span>My Account</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/notification/index/key/$notification/index$/" id="nav-admin-system-adminnotification"    class=""><span>Notifications</span></a>
+</li>
+<li class="  parent level1"> <a href="#" id="nav-admin-system-api"   onclick="return false" class=""><span>Web Services</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/api_user/index/key/$api_user/index$/" id="nav-admin-system-api-users"    class=""><span>SOAP/XML-RPC - Users</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/api_role/index/key/$api_role/index$/" id="nav-admin-system-api-roles"    class=""><span>SOAP/XML-RPC - Roles</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/api2_role/index/key/$api2_role/index$/" id="nav-admin-system-api-rest_roles"    class=""><span>REST - Roles</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/api2_attribute/index/key/$api2_attribute/index$/" id="nav-admin-system-api-rest_attributes"    class=""><span>REST - Attributes</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/oauth_consumer/index/key/$oauth_consumer/index$/" id="nav-admin-system-api-oauth_consumer"    class=""><span>REST - OAuth Consumers</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/oauth_authorizedTokens/index/key/$oauth_authorizedTokens/index$/" id="nav-admin-system-api-oauth_authorized_tokens"    class=""><span>REST - OAuth Authorized Tokens</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/oauth_admin_token/index/key/$oauth_admin_token/index$/" id="nav-admin-system-api-oauth_admin_token"    class=""><span>REST - My Apps</span></a>
+</li>
+</ul>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/system_design/index/key/$system_design/index$/" id="nav-admin-system-design"    class=""><span>Design</span></a>
+</li>
+<li class="  parent level1"> <a href="#" id="nav-admin-system-convert"   onclick="return false" class=""><span>Import/Export</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/import/index/key/$import/index$/" id="nav-admin-system-convert-import"    class=""><span>Import</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/export/index/key/$export/index$/" id="nav-admin-system-convert-export"    class=""><span>Export</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/system_convert_gui/index/key/$system_convert_gui/index$/" id="nav-admin-system-convert-gui"    class=""><span>Dataflow - Profiles</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/system_convert_profile/index/key/$system_convert_profile/index$/" id="nav-admin-system-convert-profiles"    class=""><span>Dataflow - Advanced Profiles</span></a>
+</li>
+</ul>
+</li>
+<li class="  parent level1"> <a href="http://127.0.0.1/index.php/admin/system_currency/index/key/$system_currency/index$/" id="nav-admin-system-currency"    class=""><span>Manage Currency</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/system_currency/index/key/$system_currency/index$/" id="nav-admin-system-currency-rates"    class=""><span>Rates</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/system_currencysymbol/index/key/$system_currencysymbol/index$/" id="nav-admin-system-currency-symbols"    class=""><span>Symbols</span></a>
+</li>
+</ul>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/system_email_template/index/key/$system_email_template/index$/" id="nav-admin-system-email_template"    class=""><span>Transactional Emails</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/system_variable/index/key/$system_variable/index$/" id="nav-admin-system-variable"    class=""><span>Custom Variables</span></a>
+</li>
+<li class="  parent level1"> <a href="#" id="nav-admin-system-acl"   onclick="return false" class=""><span>Permissions</span></a>
+<ul >
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/permissions_user/index/key/$permissions_user/index$/" id="nav-admin-system-acl-users"    class=""><span>Users</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/permissions_role/index/key/$permissions_role/index$/" id="nav-admin-system-acl-roles"    class=""><span>Roles</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/permissions_variable/index/key/$permissions_variable/index$/" id="nav-admin-system-acl-variables"    class=""><span>Variables</span></a>
+</li>
+<li class="  level2"> <a href="http://127.0.0.1/index.php/admin/permissions_block/index/key/$permissions_block/index$/" id="nav-admin-system-acl-blocks"    class=""><span>Blocks</span></a>
+</li>
+<li class="  last level2"> <a href="http://127.0.0.1/index.php/admin/permissions_orphanedResource/index/key/$permissions_orphanedResource/index$/" id="nav-admin-system-acl-orphaned_resources"    class=""><span>Orphaned Role Resources</span></a>
+</li>
+</ul>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/cache/index/key/$cache/index$/" id="nav-admin-system-cache"    class=""><span>Cache Management</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/process/list/key/$process/list$/" id="nav-admin-system-index"    class=""><span>Index Management</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/system_store/index/key/$system_store/index$/" id="nav-admin-system-store"    class=""><span>Manage Stores</span></a>
+</li>
+<li class="  level1"> <a href="http://127.0.0.1/index.php/admin/sales_order_status/index/key/$sales_order_status/index$/" id="nav-admin-system-order_statuses"    class=""><span>Order Statuses</span></a>
+</li>
+<li class="  last level1"> <a href="http://127.0.0.1/index.php/admin/system_config/index/key/$system_config/index$/" id="nav-admin-system-config"    class=""><span>Configuration</span></a>
+</li>
+</ul>
+</li>
+</ul>
+<!-- menu end -->
+</div>

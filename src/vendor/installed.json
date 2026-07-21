@@ -1,0 +1,33 @@
+[
+    {
+        "packageName": "colinmollenhour\/cache-backend-redis",
+        "version": "1.18.0.0-1910c45781bae0744d2f92454150e0e98634e815",
+        "installedFiles": [
+            "\/app\/code\/community\/Cm\/Cache\/Backend\/Redis.php",
+            "\/lib\/Credis"
+        ]
+    },
+    {
+        "packageName": "colinmollenhour\/magento-redis-session",
+        "version": "3.3.0.0-d86fc3789f884cb4b04a9353022a9a8ce89efbbd",
+        "installedFiles": [
+            "\/app\/code\/community\/Cm\/RedisSession",
+            "\/app\/etc\/modules\/Cm_RedisSession.xml"
+        ]
+    },
+    {
+        "packageName": "empiricompany\/openmage_ignition",
+        "version": "1.5.2.0-4e89eedc5bcbde918d2b012ec03608cb2e8272e7",
+        "installedFiles": [
+            "\/app\/code\/community\/MM\/Ignition",
+            "\/app\/etc\/modules\/MM_Ignition.xml"
+        ]
+    },
+    {
+        "packageName": "openmage\/dev-translations",
+        "version": "1.0.1.0-78e3ee754d34be591e1a7034d3a5a787fe9c142f",
+        "installedFiles": [
+            "\/shell\/translations.php"
+        ]
+    }
+]
