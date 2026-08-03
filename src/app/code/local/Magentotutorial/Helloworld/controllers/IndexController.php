@@ -3,13 +3,15 @@ class Magentotutorial_Helloworld_IndexController extends Mage_Core_Controller_Fr
 {
     public function indexAction()
     {
-        $this->getResponse()->setBody('Hello World');
+        $this->loadLayout();
+        $this->renderLayout();
     }
 
-    public function goodbyeAction()
-    {
-        $this->getResponse()->setBody('Goodbye World!');
-    }
+   public function goodbyeAction()
+{
+    $this->loadLayout();
+    $this->renderLayout();
+}
 
     public function paramsAction()
     {
